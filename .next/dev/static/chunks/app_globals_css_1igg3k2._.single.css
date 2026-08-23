@@ -1,0 +1,74 @@
+/* [project]/app/globals.css [app-client] (css) */
+.app-shell {
+  min-height: 100vh;
+}
+
+.risk-card {
+  background: #f8f7ff;
+  border: 1px solid #e8e5ff;
+  border-radius: 12px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 17px;
+  padding: 16px;
+  display: flex;
+}
+
+.risk-card h3 {
+  margin: 5px 0 3px;
+  font: 600 15px Playfair Display, serif;
+}
+
+.risk-card p {
+  color: #777487;
+  margin: 0;
+  font-size: 10px;
+}
+
+.risk-score {
+  color: #6358d8;
+  text-align: right;
+}
+
+.risk-score strong {
+  font: 700 20px Playfair Display, serif;
+  display: block;
+}
+
+.risk-score small {
+  letter-spacing: .04em;
+  font: 500 9px DM Mono, monospace;
+}
+
+.sentiment-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-top: 15px;
+  display: grid;
+}
+
+.sentiment-metric {
+  background: #faf9fb;
+  border-radius: 7px;
+  padding: 10px;
+}
+
+.sentiment-metric small {
+  color: #8f8c99;
+  margin-bottom: 3px;
+  font-size: 9px;
+  display: block;
+}
+
+.sentiment-metric strong, .sentiment-metric .positive {
+  font-size: 12px;
+}
+
+@media (max-width: 720px) {
+  .sentiment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=app_globals_css_1igg3k2._.single.css.map*/

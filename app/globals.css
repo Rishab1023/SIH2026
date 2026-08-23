@@ -1,0 +1,15 @@
+@import '../styles.css';
+
+.app-shell { min-height: 100vh; }
+.risk-card { background: #f8f7ff; border: 1px solid #e8e5ff; border-radius: 12px; padding: 16px; margin-top: 17px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.risk-card h3 { margin: 5px 0 3px; font: 600 15px 'Playfair Display', serif; }
+.risk-card p { color: #777487; font-size: 10px; margin: 0; }
+.risk-score { color: #6358d8; text-align: right; }
+.risk-score strong { display: block; font: 700 20px 'Playfair Display', serif; }
+.risk-score small { font: 500 9px 'DM Mono', monospace; letter-spacing: .04em; }
+.sentiment-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 15px; }
+.sentiment-metric { padding: 10px; border-radius: 7px; background: #faf9fb; }
+.sentiment-metric small { color: #8f8c99; font-size: 9px; display: block; margin-bottom: 3px; }
+.sentiment-metric strong { font-size: 12px; }
+.sentiment-metric .positive { font-size: 12px; }
+@media(max-width:720px) { .sentiment-grid { grid-template-columns: 1fr; } }
