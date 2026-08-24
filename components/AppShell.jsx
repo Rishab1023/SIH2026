@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import MobileSidebar from './MobileSidebar';
 
 const links = [
   ['◈', 'Dashboard', '/'], ['▦', 'Portfolio', '/portfolio'], ['◌', 'Health score', '/health'],
@@ -7,7 +8,7 @@ const links = [
 ];
 
 export default function AppShell({ children, active = 'Dashboard' }) {
-  return <div className="app-shell"><aside className="sidebar">
+  return <div className="app-shell"><MobileSidebar active={active} /><aside className="sidebar">
     <Link href="/" className="brand"><span className="brand-mark">L</span><span>InvestIQ<span className="brand-dot">.</span></span></Link>
     <div className="portfolio-switch"><span className="status-dot" />Personal portfolio <span>⌄</span></div>
     <p className="nav-label">WORKSPACE</p><nav>{links.map(([icon, label, href]) => <Link className={active === label ? 'active' : ''} href={href} key={label}><span className="nav-icon">{icon}</span>{label}{label === 'AI Doctor' && <b>3</b>}</Link>)}</nav>
