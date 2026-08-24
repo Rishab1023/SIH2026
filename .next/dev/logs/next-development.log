@@ -21,3 +21,15 @@
 {"timestamp":"00:09:37.839","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
 {"timestamp":"00:16:30.752","source":"Server","level":"LOG","message":"✓ Compiled in 655ms"}
 {"timestamp":"00:17:42.715","source":"Server","level":"LOG","message":"✓ Compiled in 98ms"}
+{"timestamp":"00:23:40.843","source":"Server","level":"LOG","message":"✓ Compiled in 109ms"}
+{"timestamp":"00:23:42.594","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:23:42.652","source":"Server","level":"LOG","message":"✓ Compiled in 14ms"}
+{"timestamp":"00:23:42.804","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:23:47.600","source":"Server","level":"LOG","message":"✓ Compiled in 16ms"}
+{"timestamp":"00:23:49.351","source":"Server","level":"LOG","message":"✓ Compiled in 93ms"}
+{"timestamp":"00:23:51.923","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:23:52.010","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:23:56.918","source":"Server","level":"LOG","message":"✓ Compiled in 14ms"}
+{"timestamp":"00:24:03.507","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:24:19.461","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:24:19.462","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
