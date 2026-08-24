@@ -1,7 +1,7 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Lumen | AI Portfolio Copilot',
+  title: 'InvestIQ | AI Portfolio Copilot',
   description: 'Explainable portfolio intelligence and scenario analysis.'
 };
 

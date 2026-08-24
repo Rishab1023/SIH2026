@@ -12,7 +12,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 const metadata = {
-    title: 'Lumen | AI Portfolio Copilot',
+    title: 'InvestIQ | AI Portfolio Copilot',
     description: 'Explainable portfolio intelligence and scenario analysis.'
 };
 function RootLayout({ children }) {
