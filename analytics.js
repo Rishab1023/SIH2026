@@ -37,3 +37,18 @@ export const simulate = (items, ticker, pct) => {
     ? { ...item, value: targetValue }
     : { ...item, value: item.value + delta * item.value / otherValue });
 };
+
+// Sets a selected holding or group to a combined target percentage. Selected
+// holdings retain their relative mix; unselected holdings absorb the remainder.
+export const simulateSelection = (items, tickers, pct) => {
+  const selected = items.filter((item) => tickers.includes(item.ticker));
+  const unselected = items.filter((item) => !tickers.includes(item.ticker));
+  if (!selected.length || !unselected.length) return items.map((item) => ({ ...item }));
+  const portfolioValue = total(items);
+  const selectedValue = total(selected);
+  const targetSelectedValue = portfolioValue * pct / 100;
+  const targetUnselectedValue = portfolioValue - targetSelectedValue;
+  return items.map((item) => tickers.includes(item.ticker)
+    ? { ...item, value: targetSelectedValue * item.value / selectedValue }
+    : { ...item, value: targetUnselectedValue * item.value / total(unselected) });
+};

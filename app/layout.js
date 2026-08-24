@@ -1,5 +1,6 @@
 import './globals.css';
 import './mobile.css';
+import './simulator.css';
 
 export const metadata = {
   title: 'InvestIQ | AI Portfolio Copilot',

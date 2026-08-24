@@ -12,6 +12,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 ;
+;
 const metadata = {
     title: 'InvestIQ | AI Portfolio Copilot',
     description: 'Explainable portfolio intelligence and scenario analysis.'
@@ -23,12 +24,12 @@ function RootLayout({ children }) {
             children: children
         }, void 0, false, {
             fileName: "[project]/app/layout.js",
-            lineNumber: 10,
+            lineNumber: 11,
             columnNumber: 26
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/layout.js",
-        lineNumber: 10,
+        lineNumber: 11,
         columnNumber: 10
     }, this);
 }

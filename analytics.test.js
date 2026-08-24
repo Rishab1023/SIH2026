@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { holdings, contribution, hhi, simulate, total, weight } from './analytics.js';
+import { holdings, contribution, hhi, simulate, simulateSelection, total, weight } from './analytics.js';
 
 test('portfolio weights total 100%', () => {
   assert.ok(Math.abs(holdings.reduce((sum, item) => sum + weight(item, holdings), 0) - 1) < 1e-10);
@@ -13,4 +13,10 @@ test('simulation preserves total portfolio value', () => {
 });
 test('concentration is bounded', () => {
   assert.ok(hhi(holdings) > 0 && hhi(holdings) < 1);
+});
+test('multi-holding scenario keeps selected positions in their relative mix', () => {
+  const scenario = simulateSelection(holdings, ['NVDA', 'MSFT'], 40);
+  const selected = scenario.filter((item) => ['NVDA', 'MSFT'].includes(item.ticker));
+  assert.equal(Math.round(total(selected) / total(scenario) * 100), 40);
+  assert.ok(Math.abs(selected[0].value / selected[1].value - holdings[0].value / holdings[1].value) < 1e-10);
 });
